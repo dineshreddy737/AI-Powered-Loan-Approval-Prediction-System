@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "loan_amount",
+    "impact": -0.0222
+  },
+  {
+    "feature": "commercial_assets_value",
+    "impact": -0.0111
+  },
+  {
+    "feature": "luxury_assets_value",
+    "impact": -0.0111
+  },
+  {
+    "feature": "bank_asset_value",
+    "impact": -0.0111
+  },
+  {
+    "feature": "loan_term",
+    "impact": -0.0056
+  },
+  {
+    "feature": "residential_assets_value",
+    "impact": -0.0056
+  },
+  {
+    "feature": "no_of_dependents",
+    "impact": 0.0
+  },
+  {
+    "feature": "income_annum",
+    "impact": 0.0
+  },
+  {
+    "feature": "cibil_score",
+    "impact": 0.0
+  },
+  {
+    "feature": "self_employed",
+    "impact": 0.0
+  }
+]
