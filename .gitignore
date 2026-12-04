@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.vercel/
+.env
+.env.*.local
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.DS_Store
+machine_learning/data/
