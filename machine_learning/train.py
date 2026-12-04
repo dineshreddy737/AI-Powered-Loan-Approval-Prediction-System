@@ -25,7 +25,7 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.svm import SVC
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT.parent / "backend" / "artifacts"
+OUTPUT = ROOT / "backend" / "artifacts"
 DATA_URL = "https://raw.githubusercontent.com/mukulkatewa/loan-approval-prediction/c6b67d1908984ec2e3ce5d13f3c0cbdcbf3293a7/data/loan_approval_dataset.csv"
 NUMERIC = ["no_of_dependents", "income_annum", "loan_amount", "loan_term",
            "cibil_score", "residential_assets_value", "commercial_assets_value",
