@@ -54,7 +54,7 @@ def resources():
         model = joblib.load(ARTIFACTS / "best_model.joblib")
         files = {name: json.loads((ARTIFACTS / name).read_text()) for name in names}
         return model, files
-    except (OSError, ValueError, ImportError) as exc:
+    except (OSError, ValueError, ImportError, AttributeError, ModuleNotFoundError) as exc:
         raise HTTPException(status_code=503, detail="Trained model artifacts are not deployed") from exc
 
 def inference(applicant: Applicant):
